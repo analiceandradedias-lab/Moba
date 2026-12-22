@@ -1,0 +1,29 @@
+ENTRE NÓS — GUIA DE PUBLICAÇÃO (protótipo)
+
+O que já está preparado
+- index.html: página do site e experiência dos presentes.
+- supabase.sql: tabela, função de leitura pública por link e políticas de armazenamento.
+- Salvamento de texto, fotos e música no Supabase.
+- Link exclusivo ?presente=... e QR Code.
+- Acesso de quem recebe o presente em modo de visualização.
+
+O que você precisa fazer (conta gratuita)
+1. Criar um projeto no Supabase: https://supabase.com/
+2. Em Authentication > Providers, habilitar Anonymous Sign-Ins.
+3. Abrir SQL Editor, colar todo o conteúdo de supabase.sql e executar.
+4. Em Project Settings > API, copiar Project URL e a chave anon/public.
+5. Abrir index.html em um editor de texto e substituir:
+   COLE_AQUI_A_URL_DO_SEU_PROJETO
+   COLE_AQUI_A_CHAVE_PUBLICA_ANON
+   pelos valores do seu projeto. Nunca coloque a service_role key no site.
+6. Publicar a pasta em uma hospedagem de site estático (por exemplo, Cloudflare Pages ou Netlify).
+   O arquivo index.html deve ficar na raiz publicada.
+7. Abrir o endereço publicado, criar um presente e usar “Salvar na nuvem e gerar link”.
+
+Importante
+- Esta configuração é um protótipo. O link público é somente para leitura.
+- A edição é feita na sessão/dispositivo que criou o presente; edição com conta em vários dispositivos ainda precisa de login próprio.
+- Os arquivos do bucket são públicos para que o destinatário veja fotos/áudio. Não envie imagens privadas ou sensíveis.
+- O plano gratuito tem limites de armazenamento, tráfego e uso que podem mudar. “Gratuito” não significa armazenamento ilimitado ou garantia de disponibilidade para sempre.
+- Para proteção contra abuso, exclusão de presentes, limites de upload, autenticação real, moderação e backups, será necessária uma etapa de endurecimento antes de abrir ao público.
+- O protótipo salva fotos selecionadas nesta sessão. Se a pessoa trocar de etapa e o navegador descartar os arquivos selecionados, selecione novamente antes de salvar.

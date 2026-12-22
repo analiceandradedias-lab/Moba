@@ -1,0 +1,4 @@
+Entre Nós — pacote inicial de publicação
+
+Comece por GUIA-DE-PUBLICACAO.txt. Não publique antes de configurar Supabase e substituir as duas credenciais públicas no index.html.
+Execute supabase.sql no SQL Editor do Supabase.
